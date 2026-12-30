@@ -34,14 +34,14 @@
     <h1 class="so-leitor">Josue Marques</h1>
     <div class="hero-pe"><p>DJ e produtor<br>de Mega Funk</p><p>Mídia kit<br>2027</p></div>
   </div>
-  <figure class="hero-foto" data-neg="festa"><img src="assets/fotos/hero-m.webp" alt="Josue Marques de perfil, de óculos escuros, sob luz vermelha" fetchpriority="high"></figure>
+  <figure class="hero-foto pisca" data-pisca="hero-m"><img class="on" src="assets/fotos/hero-m.webp" alt="Josue Marques de perfil, de óculos escuros, sob luz vermelha" fetchpriority="high"></figure>
 </section>
 
 <section class="bio claro" id="bio" data-tom="claro">
   <canvas class="bayer" data-bayer="claro" aria-hidden="true"></canvas>
   <h2 class="gigante" data-sobe>Biografia</h2>
   <div class="bio-grade">
-    <figure class="bio-foto" data-neg><img src="assets/fotos/camisa.webp" alt="Josue Marques de camisa clara diante de um fundo vermelho" loading="lazy"></figure>
+    <figure class="bio-foto pisca" data-pisca="camisa"><img class="on" src="assets/fotos/camisa.webp" alt="Josue Marques de camisa clara diante de um fundo vermelho" loading="lazy"></figure>
     <div class="bio-texto" id="release">
       <p>DJ Josue Marques é DJ e produtor de Mega Funk. Natural de São Paulo, iniciou sua trajetória na música em 2019, no interior do Paraná, e desde então vem conquistando espaço com produções autorais e apresentações.</p>
       <div class="bio-mais" id="mais"><div>
@@ -55,11 +55,16 @@
 </section>
 
 <section class="numeros vermelho" id="numeros">
-  <canvas class="gl" data-gl="numeros" aria-hidden="true"></canvas>
-  <p class="num-linha fina" data-sobe>Mais de</p>
-  <p class="num-grande" data-ajusta><span data-conta="15">15</span> milhões</p>
-  <p class="num-linha" data-sobe>de streams no Spotify</p>
-  <div class="num-baixo"><p><b><span data-conta="1.5">1,5</span> milhão</b></p><p>de ouvintes no Spotify<br>nos últimos 12 meses</p></div>
+  <div class="num-txt">
+    <p class="num-linha fina" data-sobe>Mais de</p>
+    <p class="num-grande" data-ajusta><span data-conta="15">15</span> milhões</p>
+    <p class="num-linha" data-sobe>de streams no Spotify</p>
+    <div class="num-baixo"><p><b><span data-conta="1.5">1,5</span> milhão</b></p><p>de ouvintes no Spotify<br>nos últimos 12 meses</p></div>
+  </div>
+  <figure class="nf nf-1" data-anda=".05"><canvas class="gl" data-gl="numeros" role="img" aria-label="Retrato de Josue Marques em pontos de impressão"></canvas></figure>
+  <figure class="nf nf-2" data-anda="-.16"><img src="assets/fotos/perfil-corrida.webp" alt="" loading="lazy"></figure>
+  <figure class="nf nf-3" data-anda="-.1"><img src="assets/fotos/cavalos.webp" alt="" loading="lazy"></figure>
+  <figure class="nf nf-4" data-anda="-.04"><img src="assets/fotos/cadeira.webp" alt="" loading="lazy"></figure>
   <div class="fita fita-corta" aria-hidden="true"><div class="fita-anda" data-fita="logo"></div></div>
 </section>
 
@@ -88,7 +93,7 @@
 <section class="frase preto" id="frase" data-cena>
   <div class="frase-palco"><canvas class="bayer" data-bayer="frase" aria-hidden="true"></canvas>
     <div class="fr-video" id="fr-video"><video muted loop playsinline preload="none" poster="assets/videos/frase.webp" data-src="assets/videos/frase.mp4" aria-hidden="true"></video><canvas class="gl" data-gl="frase" aria-hidden="true"></canvas></div>
-    <p class="so-leitor">Mas esse é o Josue Marques caralho, só lança as braba!</p>
+    <p class="so-leitor">Mas esse é o Josue Marques car**ho, só lança as braba!</p>
     <div class="fr-texto fr-fora" aria-hidden="true"></div><div class="fr-texto fr-dentro" aria-hidden="true"></div>
   </div>
 </section>
@@ -112,7 +117,7 @@
   <h2 class="gigante" data-sobe>Rider</h2>
   <div class="rider-grade">
     <div class="rider-col"><h3>Técnico</h3><ul><li>2 cabos XLR para o equipamento do DJ</li><li>2 caixas de retorno posicionadas (esquerda e direita)</li><li>1 microfone em perfeita qualidade</li><li>Mesa de, no mínimo, 2 x 1 m (comprimento x largura) para o equipamento do DJ</li><li>Pontos de energia (tomadas) 110 V ou 220 V, no mínimo 3</li></ul></div>
-    <figure data-neg><img src="assets/fotos/perfil-corrida.webp" alt="Josue Marques de óculos e blusa de corrida" loading="lazy"></figure>
+    <figure class="pisca" data-pisca="corrente,corrida,preta,perfil-corrida"><img class="on" src="assets/fotos/corrente.webp" alt="Josue Marques de óculos escuros, camiseta preta e corrente" loading="lazy"><img src="assets/fotos/corrida.webp" alt="" loading="lazy"><img src="assets/fotos/preta.webp" alt="" loading="lazy"><img src="assets/fotos/perfil-corrida.webp" alt="" loading="lazy"></figure>
     <div class="rider-col"><h3>Camarim</h3><ul><li>1 garrafa de Jack Fire</li><li>8 latas de Coca-Cola</li><li>1 pizza grande (calabresa e strogonoff)</li><li>6 águas sem gás</li></ul></div>
   </div>
 </section>
@@ -125,9 +130,9 @@
 
 <section class="booking" id="booking">
   <figure class="book-foto" data-neg="entrada"><picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/fotos/booking.webp"><img src="assets/fotos/booking-d.webp" alt="Josue Marques de óculos escuros e camiseta preta" loading="lazy"></picture></figure>
-  <i class="ruido" aria-hidden="true"></i>
+  <div class="ruido" aria-hidden="true"><picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/neg/booking.webp"><img src="assets/neg/booking-d.webp" alt=""></picture><i></i></div>
   <div class="book-texto">
-    <h2 class="gigante"><span class="fina">Bora</span> fechar uma data?</h2>
+    <h2 class="gigante"><span class="fina">Bora</span> <b>fechar</b> <b>uma data?</b></h2>
     <a class="book-fone" data-zap>(42) 99823-2101</a>
     <div class="botoes"><a class="bt bt-preto" data-zap>Chamar no WhatsApp</a><a class="bt bt-claro" data-presskit target="_blank" rel="noopener">Abrir presskit ↗</a></div>
   </div>
