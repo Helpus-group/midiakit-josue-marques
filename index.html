@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Josue Marques | Mídia kit 2027</title>
+<meta name="description" content="Mídia kit do DJ e produtor de Mega Funk Josue Marques: bio, faixas, vídeos ao vivo, maiores públicos, rider e booking.">
+<meta name="theme-color" content="#140405">
+<meta property="og:title" content="Josue Marques | Mídia kit 2027">
+<meta property="og:description" content="DJ e produtor de Mega Funk. Mais de 15 milhões de streams no Spotify.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://midiakit-josue-marques.vercel.app/og.jpg">
+<meta property="og:url" content="https://midiakit-josue-marques.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://midiakit-josue-marques.vercel.app/">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="assets/fontes/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/logo.webp" as="image">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="carregando">
+<div class="abre" id="abre" aria-hidden="true"></div>
+
+<header class="topo" id="topo">
+  <div class="topo-e"><a class="topo-logo" href="#inicio" aria-label="Josue Marques, início"></a>
+  <nav aria-label="Seções"><a href="#bio">Bio</a><a href="#aovivo">Ao vivo</a><a href="#faixas">Músicas</a><a href="#publicos">Públicos</a><a href="#rider">Rider</a></nav></div>
+  <a class="topo-cta" data-zap href="#booking">Contratar</a>
+</header>
+
+<main id="main">
+<section class="hero" id="inicio">
+  <div class="hero-lado"><canvas class="bayer" data-bayer="hero" aria-hidden="true"></canvas>
+    <div class="hero-mini" id="mini" aria-hidden="true"></div>
+    <h1 class="so-leitor">Josue Marques</h1>
+    <div class="hero-pe"><p>DJ e produtor<br>de Mega Funk</p><p>Mídia kit<br>2027</p></div>
+  </div>
+  <figure class="hero-foto" data-neg="festa"><img src="assets/fotos/hero-m.webp" alt="Josue Marques de perfil, de óculos escuros, sob luz vermelha" fetchpriority="high"></figure>
+</section>
+
+<section class="bio claro" id="bio" data-tom="claro">
+  <canvas class="bayer" data-bayer="claro" aria-hidden="true"></canvas>
+  <h2 class="gigante" data-sobe>Biografia</h2>
+  <div class="bio-grade">
+    <figure class="bio-foto" data-neg><img src="assets/fotos/camisa.webp" alt="Josue Marques de camisa clara diante de um fundo vermelho" loading="lazy"></figure>
+    <div class="bio-texto" id="release">
+      <p>DJ Josue Marques é DJ e produtor de Mega Funk. Natural de São Paulo, iniciou sua trajetória na música em 2019, no interior do Paraná, e desde então vem conquistando espaço com produções autorais e apresentações.</p>
+      <div class="bio-mais" id="mais"><div>
+        <p>Nos últimos 12 meses, suas músicas alcançaram mais de 1,5 milhão de ouvintes no Spotify e somam mais de 15 milhões de streams, números que refletem o crescimento do projeto e a força das suas produções nas plataformas digitais.</p>
+        <p>Ao longo da carreira, já passou por festivais, eventos universitários e casas noturnas nos estados do Paraná, Santa Catarina, Rio Grande do Sul e São Paulo, dividindo o palco com grandes artistas e levando seu show para milhares de pessoas.</p>
+        <p>Sempre buscando levar novidades para a pista, DJ Josue Marques segue lançando músicas, expandindo seu público e fortalecendo seu nome como um dos destaques da nova geração do Mega Funk.</p>
+      </div></div>
+      <div class="botoes"><button class="bt bt-linha so-cel" id="vermais" aria-expanded="false" aria-controls="mais">Ver mais</button><button class="bt" id="copiar">Copiar release</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="numeros vermelho" id="numeros">
+  <canvas class="gl" data-gl="numeros" aria-hidden="true"></canvas>
+  <p class="num-linha fina" data-sobe>Mais de</p>
+  <p class="num-grande" data-ajusta><span data-conta="15">15</span> milhões</p>
+  <p class="num-linha" data-sobe>de streams no Spotify</p>
+  <div class="num-baixo"><p><b><span data-conta="1.5">1,5</span> milhão</b></p><p>de ouvintes no Spotify<br>nos últimos 12 meses</p></div>
+  <div class="fita fita-corta" aria-hidden="true"><div class="fita-anda" data-fita="logo"></div></div>
+</section>
+
+<section class="aovivo preto" id="aovivo" data-cena>
+  <div class="palco">
+    <div class="filme" data-filme="1" data-drop="6"></div><div class="filme" data-filme="2" data-drop="2"></div><div class="filme" data-filme="3" data-drop="2"></div>
+    <div class="palco-pe"><h2 class="apara">Ao vivo</h2><div class="prog" id="prog-vivo"></div><button class="bt" id="comsom">Ver com som</button></div>
+  </div>
+</section>
+
+<section class="drops preto" id="drops">
+  <canvas class="bayer" data-bayer="preto" aria-hidden="true"></canvas>
+  <div class="cabeca"><h2 class="titulo" data-sobe>Drops na pista</h2><div class="setas"><button aria-label="Anteriores" data-seta="-1">←</button><button aria-label="Próximos" data-seta="1">→</button></div></div>
+  <div class="trilho" id="trilho"></div>
+  <div class="prog" id="prog-drops"></div>
+</section>
+
+<section class="musicas preto" id="faixas" data-cena>
+  <div class="ms-palco"><canvas class="bayer" data-bayer="preto" aria-hidden="true"></canvas>
+    <div class="ms-titulo" id="ms-titulo"></div>
+    <div class="ms-trilho" id="ms-trilho"></div>
+    <div class="ms-info" id="ms-info"></div>
+  </div>
+</section>
+
+<section class="frase preto" id="frase" data-cena>
+  <div class="frase-palco"><canvas class="bayer" data-bayer="frase" aria-hidden="true"></canvas>
+    <div class="fr-video" id="fr-video"><video muted loop playsinline preload="none" poster="assets/videos/frase.webp" data-src="assets/videos/frase.mp4" aria-hidden="true"></video><canvas class="gl" data-gl="frase" aria-hidden="true"></canvas></div>
+    <p class="so-leitor">Mas esse é o Josue Marques caralho, só lança as braba!</p>
+    <div class="fr-texto fr-fora" aria-hidden="true"></div><div class="fr-texto fr-dentro" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="publicos claro" id="publicos" data-tom="claro">
+  <canvas class="bayer" data-bayer="claro" aria-hidden="true"></canvas>
+  <div class="pub-grade"><div><h2 class="gigante" data-sobe>Maiores públicos</h2><ol id="lista"></ol></div><div class="mapa" id="mapa"><canvas role="img" aria-label="Mapa do Paraná com Ponta Grossa, Francisco Beltrão, Toledo e Guarapuava em destaque"></canvas></div></div>
+  <p class="estados">Paraná <i>/</i> Santa Catarina <i>/</i> Rio Grande do Sul <i>/</i> São Paulo</p>
+</section>
+
+<section class="galeria preto" id="galeria" data-cena>
+  <div class="gal-palco"><canvas class="bayer" data-bayer="preto" aria-hidden="true"></canvas>
+    <h2 class="gal-palavra">Presskit</h2>
+    <div class="moldura" id="moldura"></div>
+    <a class="bt" data-presskit target="_blank" rel="noopener">Presskit · fotos em alta ↗</a>
+  </div>
+</section>
+
+<section class="rider vermelho" id="rider">
+  <canvas class="bayer" data-bayer="vermelho" aria-hidden="true"></canvas>
+  <h2 class="gigante" data-sobe>Rider</h2>
+  <div class="rider-grade">
+    <div class="rider-col"><h3>Técnico</h3><ul><li>2 cabos XLR para o equipamento do DJ</li><li>2 caixas de retorno posicionadas (esquerda e direita)</li><li>1 microfone em perfeita qualidade</li><li>Mesa de, no mínimo, 2 x 1 m (comprimento x largura) para o equipamento do DJ</li><li>Pontos de energia (tomadas) 110 V ou 220 V, no mínimo 3</li></ul></div>
+    <figure data-neg><img src="assets/fotos/perfil-corrida.webp" alt="Josue Marques de óculos e blusa de corrida" loading="lazy"></figure>
+    <div class="rider-col"><h3>Camarim</h3><ul><li>1 garrafa de Jack Fire</li><li>8 latas de Coca-Cola</li><li>1 pizza grande (calabresa e strogonoff)</li><li>6 águas sem gás</li></ul></div>
+  </div>
+</section>
+
+<section class="redes claro" id="redes" data-tom="claro">
+  <canvas class="bayer" data-bayer="claro" aria-hidden="true"></canvas>
+  <h2 class="titulo" data-sobe>Siga Josue Marques nas redes</h2>
+  <div class="paineis" id="paineis"></div>
+</section>
+
+<section class="booking" id="booking">
+  <figure class="book-foto" data-neg="entrada"><picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/fotos/booking.webp"><img src="assets/fotos/booking-d.webp" alt="Josue Marques de óculos escuros e camiseta preta" loading="lazy"></picture></figure>
+  <i class="ruido" aria-hidden="true"></i>
+  <div class="book-texto">
+    <h2 class="gigante"><span class="fina">Bora</span> fechar uma data?</h2>
+    <a class="book-fone" data-zap>(42) 99823-2101</a>
+    <div class="botoes"><a class="bt bt-preto" data-zap>Chamar no WhatsApp</a><a class="bt bt-claro" data-presskit target="_blank" rel="noopener">Abrir presskit ↗</a></div>
+  </div>
+</section>
+
+<footer class="rodape preto" id="rodape">
+  <canvas class="bayer" data-bayer="preto" aria-hidden="true"></canvas>
+  <div class="rod-grade">
+    <figure data-neg><img src="assets/fotos/mao.webp" alt="Josue Marques com a mão estendida para a câmera" loading="lazy"></figure>
+    <p class="rod-redes" id="rodape-redes"></p>
+    <nav class="rod-nav" aria-label="Rodapé"><a href="#bio">Bio</a><a href="#aovivo">Ao vivo</a><a href="#faixas">Músicas</a><a href="#booking">Booking</a></nav>
+  </div>
+  <div class="rod-pe"><p>© Josue Marques 2027</p><p>DJ e produtor de Mega Funk</p><a href="#inicio">Voltar ao topo ↑</a></div>
+</footer>
+</main>
+
+<dialog class="tela" id="tela" aria-label="Vídeo ao vivo"><button class="fechar" aria-label="Fechar vídeo">Fechar ×</button><video controls playsinline></video></dialog>
+<p class="aviso" id="aviso" role="status"></p>
+<script src="mapa.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
